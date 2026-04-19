@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Ravi Electricals",
+    "service": "electrician",
+    "location": "Hyderabad",
+    "price": 500,
+    "contact": "9876543210"
+  },
+  {
+    "id": 2,
+    "name": "Kumar Plumbing",
+    "service": "plumber",
+    "location": "Hyderabad",
+    "price": 300,
+    "contact": "9123456780"
+  },
+  {
+    "id": 3,
+    "name": "City Electric Works",
+    "service": "electrician",
+    "location": "Bangalore",
+    "price": 600,
+    "contact": "9988776655"
+  }
+]
